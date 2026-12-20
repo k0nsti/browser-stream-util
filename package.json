@@ -52,7 +52,7 @@
     "mf-hosting-frontend": "^4.0.2",
     "npm-pkgbuild": "^22.3.23",
     "semantic-release": "^26.0.3",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vite": "^8.0.0",
     "vite-plugin-compression2": "^2.0.1"
   },
